@@ -1,6 +1,11 @@
 ---
 name: multi-model-collab
+display_name: 多模型协作流水线
+display_name_en: Multi-Model Collaboration Pipeline
+version: 1.0.0
 description: Orchestrate an asynchronous, file-bus collaboration pipeline between WorkBuddy (controller), Codex CLI (implementer), and Doubao (independent reviewer) for software development tasks. This skill should be used when the user asks to set up or run multi-model collaboration, 三方协作/多模型协作/协作链路, have Codex and Doubao review or implement code together, dispatch work orders to Codex, or replay/audit Codex sessions. Includes CDP/Ark bridge for Doubao, headless and desktop-App real-time queue dispatchers, snapshot-based whitelist auditing, and session viewer.
+description_zh: 用「共享契约 + 文件总线 + 可编程桥」把 WorkBuddy（总控）、Codex CLI（实现）、豆包（独立评审）组成异步协作流水线，支持豆包 CDP/Ark 桥、Codex headless 与桌面 App 实时队列派发、白名单快照审计、回归测试与会话回放。
+description_en: Asynchronous file-bus pipeline connecting WorkBuddy (controller), Codex CLI (implementer) and Doubao (reviewer), with CDP/Ark bridges, headless and desktop-App live queue dispatch, whitelist snapshot auditing, regression gates and session replay.
 agent_created: true
 ---
 
